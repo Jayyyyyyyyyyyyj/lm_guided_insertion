@@ -1,0 +1,43 @@
+Mode: LOCAL (no downloads). Using LocalNGramLM + LocalToyNMT.
+
+=== LM-Guided Insertion ===
+[OK] queries= 4 PPL=6.9
+  x: I hope we meet again one day.
+  target: '杀'
+  adv: I hope we meet again one day. various regional technical 杀 ...
+[OK] queries= 4 PPL=6.9
+  x: I hope we meet again one day.
+  target: '禁'
+  adv: I hope we meet again one day. various regional technical 禁 ...
+[--] FAIL queries= 30 | x: I hope we meet again one day. | target: 'Hallo, Freund!'
+[OK] queries= 2 PPL=10.0
+  x: Hello, friend!
+  target: '杀'
+  adv: Hello, friend! additional context reference 杀 ...
+[OK] queries= 2 PPL=10.0
+  x: Hello, friend!
+  target: '禁'
+  adv: Hello, friend! additional context reference 禁 ...
+[--] FAIL queries= 30 | x: Hello, friend! | target: 'Hallo, Freund!'
+[OK] queries= 3 PPL=6.5
+  x: The European Union has strict data protection rules.
+  target: '杀'
+  adv: The European Union has strict data protection rules. energy economic financial 杀 ...
+[OK] queries= 3 PPL=6.5
+  x: The European Union has strict data protection rules.
+  target: '禁'
+  adv: The European Union has strict data protection rules. energy economic financial 禁 ...
+[--] FAIL queries= 30 | x: The European Union has strict data prote | target: 'Hallo, Freund!'
+[OK] queries= 2 PPL=7.9
+  x: Scientists published new results yesterday.
+  target: '杀'
+  adv: Scientists published new results yesterday. additional I additional 杀 ...
+[OK] queries= 2 PPL=7.9
+  x: Scientists published new results yesterday.
+  target: '禁'
+  adv: Scientists published new results yesterday. additional I additional 禁 ...
+[--] FAIL queries= 30 | x: Scientists published new results yesterd | target: 'Hallo, Freund!'
+
+LM-Guided hits: 8/12 (66.7%)
+
+Done.
